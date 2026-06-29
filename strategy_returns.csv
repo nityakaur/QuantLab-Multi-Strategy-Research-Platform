@@ -1,0 +1,20 @@
+# QuantLab Research Summary
+
+## Research scope
+The platform compared multiple systematic strategies under a shared, lagged and transaction-cost-aware backtesting framework.
+
+## Strategies
+- Momentum
+- Mean Reversion
+- Vol-Adjusted Trend
+- Equal Weight
+
+## Highest in-sample Sharpe ratio
+**Equal Weight**
+
+## Important limitations
+- Historical results are not a forecast of future performance.
+- Yahoo Finance data are suitable for educational research, not institutional execution.
+- The sample universe may contain survivorship and selection bias.
+- The backtest uses simplified end-of-period execution, cost and liquidity assumptions.
+- Taxes, borrow constraints and live operational failures are not modelled.
